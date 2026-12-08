@@ -1,4 +1,8 @@
-# One Packet, One Genius Upgrade
+# one-packet-genius-upgrade-20261208
+
+[![Bounty](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![Rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/freysiatiara/one-packet-genius-upgrade-20261208/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![Reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/freysiatiara/one-packet-genius-upgrade-20261208/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 Entry for the make.fun bounty
 [`u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8`](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
